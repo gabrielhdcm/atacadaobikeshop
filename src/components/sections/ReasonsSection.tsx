@@ -27,8 +27,8 @@ export function ReasonsSection() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Por que escolher"
-          title="Credenciais claras para transformar visita em confiança"
-          description="O site reforça os argumentos certos para a compra: tradição, preço justo, entrega local, montagem gratuita e atendimento com conhecimento real do segmento."
+          title="Só na Atacadão Bike Shop você encontra:"
+          description=""
           align="center"
         />
 

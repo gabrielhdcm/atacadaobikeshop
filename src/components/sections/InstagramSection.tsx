@@ -10,8 +10,8 @@ export function InstagramSection() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Instagram"
-          title="Feed visual para manter a loja em movimento também nas redes"
-          description="O grid de posts ajuda a fortalecer prova social, renovar o catálogo visualmente e convidar o público a seguir o perfil oficial da loja."
+          title="Nós estamos no Instagram com novidades, lançamentos e conteúdo exclusivo"
+          description="Siga nosso perfil para não perder nenhuma atualização e ficar por dentro de tudo que acontece na Atacadão Bike Shop."
         />
 
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-[1.4rem] border border-white/10 bg-white/[0.04] px-4 py-3 sm:mb-8 sm:rounded-[1.6rem] sm:px-5 sm:py-4">

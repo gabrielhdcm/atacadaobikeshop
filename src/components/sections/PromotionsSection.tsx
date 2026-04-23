@@ -14,8 +14,8 @@ export function PromotionsSection() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Promoções do momento"
-          title="Destaques em laranja para puxar urgência e acelerar o fechamento"
-          description="A linguagem visual reforça oportunidade e deixa a condição promocional clara para quem está pronto para pedir orçamento imediatamente."
+          title="Confira nossas ofertas imperdíveis"
+          description="Só na Atacadão Bike Shop você encontra descontos exclusivos em bikes, peças e acessórios selecionados para você pedalar com qualidade e economia."
         />
 
         <div className="mobile-snap-row sm:grid-cols-2 lg:grid-cols-3">

@@ -11,14 +11,13 @@ export function AboutSection() {
           <div>
             <SectionHeading
               eyebrow="Sobre nós"
-              title="Uma loja tradicional com fachada nova, ritmo moderno e atendimento próximo"
+              title="Uma loja tradicional, ritmo moderno e atendimento próximo"
               description="Fundada em 1994, a Atacadão Bike Shop construiu reputação em Novo Horizonte-SP combinando preço forte, atendimento consultivo e curadoria de bikes, elétricas, peças e acessórios."
             />
 
             <Reveal className="space-y-4 text-sm leading-6 text-white/70 sm:text-base sm:leading-8">
               <p>
-                A loja é revendedora OGGI, atende diferentes perfis de ciclistas e segue evoluindo com
-                uma nova fachada moderna assinada pela Todos por Borema, reforçando presença e
+                A loja é revendedora OGGI, atende diferentes perfis de ciclistas e segue evoluindo, reforçando presença e
                 credibilidade para quem entra na loja ou conhece a marca pela internet.
               </p>
               <p>
@@ -67,8 +66,7 @@ export function AboutSection() {
                     Loja pronta para vender forte no digital e no presencial
                   </h3>
                   <p className="mt-3 max-w-xl text-xs leading-6 text-white/70 sm:mt-4 sm:text-sm sm:leading-7">
-                    Placeholder de fachada e interior para apresentação visual. O layout já está pronto
-                    para receber fotos oficiais da loja e dos produtos reais.
+                    A nova identidade visual e o site reforçam a credibilidade da loja, destacam os diferenciais de atendimento e criam um ambiente convidativo para quem quer comprar a próxima bike, peça ou acessório com segurança e qualidade.
                   </p>
                 </div>
               </div>

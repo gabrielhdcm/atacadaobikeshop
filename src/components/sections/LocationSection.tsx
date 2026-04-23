@@ -16,7 +16,7 @@ export function LocationSection() {
           <SectionHeading
             eyebrow="Localização"
             title="Endereço, rota e atendimento rápido para quem quer resolver a compra hoje"
-            description="A seção de localização entrega contexto local, facilita a ida até a loja e abre um caminho rápido para contato digital ou visita presencial."
+            description="A solução completa para encontrar nossa loja e entrar em contato rapidamente."
           />
 
           <Reveal className="section-card space-y-4 p-5 sm:space-y-5 sm:p-6">

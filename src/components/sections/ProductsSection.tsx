@@ -48,6 +48,8 @@ export function ProductsSection() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Produtos em destaque"
+          title="Nossos Produtos"
+          description="Confira nossa seleção de bikes e acessórios de qualidade"
         />
 
         <Reveal className="section-card p-4 sm:p-6">

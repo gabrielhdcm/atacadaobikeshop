@@ -33,7 +33,7 @@ export function BrandsSection() {
         <SectionHeading
           eyebrow="Marcas"
           title="Parceiros e marcas que reforçam autoridade na vitrine"
-          description="A seção de marcas ajuda a comunicar confiança rapidamente e dá mais força para a loja vender desde bicicletas OGGI até componentes e acessórios reconhecidos pelo mercado."
+          description=""
           align="center"
         />
 
