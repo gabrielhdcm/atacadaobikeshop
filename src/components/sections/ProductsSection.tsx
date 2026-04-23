@@ -48,8 +48,6 @@ export function ProductsSection() {
       <div className="section-shell">
         <SectionHeading
           eyebrow="Produtos em destaque"
-          title="Busca rápida, filtro por categoria e contato direto para vender sem fricção"
-          description="O catálogo foi desenhado para facilitar a descoberta dos produtos mais relevantes e transformar interesse em conversa pelo WhatsApp."
         />
 
         <Reveal className="section-card p-4 sm:p-6">
