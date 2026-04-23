@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --energy: #ff6200;
+    --cycling: #00a651;
+    --graphite: #111111;
+    --ivory: #eeeeee;
+    color-scheme: dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply bg-graphite;
+  }
+
+  body {
+    @apply m-0 bg-graphite font-body text-white;
+    background-image:
+      radial-gradient(circle at top, rgba(255, 98, 0, 0.16), transparent 28%),
+      radial-gradient(circle at bottom right, rgba(0, 166, 81, 0.14), transparent 22%);
+    background-attachment: fixed;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button,
+  input {
+    font-family: inherit;
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  iframe {
+    @apply border-0;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  ::selection {
+    background: rgba(255, 98, 0, 0.32);
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply relative mx-auto w-full max-w-7xl px-3 sm:px-6 lg:px-8;
+  }
+
+  .section-card {
+    @apply rounded-[1.5rem] border border-white/10 bg-white/[0.05] shadow-card backdrop-blur-md sm:rounded-[2rem];
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-energy/40 bg-energy/10 px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.24em] text-energy sm:px-4 sm:py-2 sm:text-[0.68rem] sm:tracking-[0.3em];
+  }
+
+  .cta-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-energy px-4 py-3 text-[0.82rem] font-semibold text-white shadow-glow transition duration-300 hover:-translate-y-1 hover:bg-[#ff7a24] sm:px-6 sm:py-3.5 sm:text-sm;
+  }
+
+  .cta-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-4 py-3 text-[0.82rem] font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-cycling/50 hover:bg-white/[0.08] sm:px-6 sm:py-3.5 sm:text-sm;
+  }
+
+  .filter-chip {
+    @apply inline-flex items-center justify-center rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-[0.82rem] font-medium text-white/80 transition duration-300 hover:border-energy/40 hover:text-white sm:px-4 sm:py-2 sm:text-sm;
+  }
+
+  .surface-input {
+    @apply w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm text-white outline-none transition duration-300 placeholder:text-white/45 focus:border-energy/50 focus:bg-white/[0.08] sm:rounded-2xl sm:py-3;
+  }
+
+  .metric-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/30 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/70 sm:px-4 sm:py-2 sm:text-xs sm:tracking-[0.24em];
+  }
+
+  .mobile-snap-row {
+    @apply -mx-3 flex snap-x snap-mandatory gap-4 overflow-x-auto px-3 pb-2 sm:mx-0 sm:grid sm:overflow-visible sm:px-0 sm:pb-0;
+    scroll-padding-inline: 0.75rem;
+  }
+
+  .mobile-snap-card {
+    @apply min-w-[86%] snap-start sm:min-w-0;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e0e0e;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 98, 0, 0.9), rgba(0, 166, 81, 0.9));
+}
